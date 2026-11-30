@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Karibu Self — Buffet à volonté & self-service à Brazzaville · Ouvert 24h/24</title>
-<meta name="description" content="Karibu Self, restaurant buffet à volonté et self-service à Brazzaville, ouvert 24h/24. Cuisine africaine, poulet mayo, pizzas et comedy club tous les vendredis. 92 Av. de l'Indépendance.">
+<title>Karibu Self – Buffet à volonté à Brazzaville, ouvert 24h/24</title>
+<meta name="description" content="Buffet à volonté à 10 000 FCFA servi de 22h à 12h, restaurant self-service ouvert 24h/24 à Brazzaville. Comedy club le vendredi. 92 Av. de l'Indépendance.">
 <link rel="canonical" href="https://bowbosh22.github.io/karibu-self/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:url" content="https://bowbosh22.github.io/karibu-self/">
@@ -18,8 +18,8 @@
 <link rel="apple-touch-icon" href="logo-192.png">
 <meta name="theme-color" content="#120d09">
 <meta property="og:type" content="restaurant">
-<meta property="og:title" content="Karibu Self — Buffet à volonté & self-service à Brazzaville">
-<meta property="og:description" content="Ouvert 24h/24 · Poulet mayo · Cocktails · Comedy club tous les vendredis">
+<meta property="og:title" content="Karibu Self – Buffet à volonté à Brazzaville, ouvert 24h/24">
+<meta property="og:description" content="Buffet à volonté à 10 000 FCFA servi de 22h à 12h, restaurant self-service ouvert 24h/24 à Brazzaville. Comedy club le vendredi. 92 Av. de l'Indépendance.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
@@ -47,7 +47,12 @@ if (/[?&]table=/.test(location.search)) location.replace("menu.html" + location.
 ],
 "hasMenu": "https://bowbosh22.github.io/karibu-self/menu.html",
 "acceptsReservations": "https://wa.me/242068201220",
-"hasMap": "https://www.google.com/maps/search/?api=1&query=Karibu+Self+92+Avenue+de+l%27Ind%C3%A9pendance+Brazzaville",
+"hasMap": "https://www.google.com/maps/search/?api=1&query=-4.2716182%2C15.2835904&query_place_id=ChIJHboDjn4zahoR8YmHmmFkgmI",
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": -4.2716182,
+"longitude": 15.2835904
+},
 "address": {
 "@type": "PostalAddress",
 "streetAddress": "92 Av. de l'Indépendance",
@@ -254,7 +259,15 @@ footer a{color:var(--gold);font-weight:700}
 .qrb img{width:190px;height:190px;border-radius:14px;background:#fff;padding:8px;justify-self:center;display:block}
 .qrb h2{font-size:clamp(1.9rem,6vw,2.7rem)}.qrb p.t{color:var(--mute);margin-top:10px;max-width:460px}.qrb .btn{margin-top:16px}
 @media(min-width:760px){.qrb .qbox{grid-template-columns:auto 1fr;gap:40px;padding:30px 40px}.qrb img{width:210px;height:210px}}
+/*SEOTXT*/.about{padding:56px 0 8px}.about .wrap{max-width:820px}.about h2{font-size:clamp(1.7rem,5.4vw,2.4rem);margin-top:6px}.about p.t{color:var(--mute);margin-top:14px;font-size:1.02rem;max-width:720px}
+.faq{padding:30px 0 56px}.faq .wrap{max-width:820px}.faq h2{font-size:clamp(1.7rem,5.4vw,2.4rem);margin:6px 0 20px}
+.faq details{border:1px solid rgba(224,171,74,.28);border-radius:14px;background:rgba(255,255,255,.03);margin-top:10px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:16px 46px 16px 18px;font-weight:700;font-size:.98rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:1.4rem;line-height:1;font-weight:500}
+.faq details[open] summary::after{content:"–"}.faq details p{padding:0 18px 18px;color:var(--mute)}
 </style>
+<script type="application/ld+json" id="faq-ld">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Karibu Self est-il ouvert 24h/24 ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, Karibu Self est ouvert 24h/24."}}, {"@type": "Question", "name": "Quel est le prix du buffet à volonté ?", "acceptedAnswer": {"@type": "Answer", "text": "Le buffet est à 10 000 FCFA. Il est servi de 22h le soir jusqu'à 12h le lendemain, toute la nuit et le matin."}}, {"@type": "Question", "name": "Quand a lieu le comedy club ?", "acceptedAnswer": {"@type": "Answer", "text": "Chaque vendredi, de 18h à 19h30."}}, {"@type": "Question", "name": "Où se trouve Karibu Self à Brazzaville ?", "acceptedAnswer": {"@type": "Answer", "text": "Au 92 avenue de l'Indépendance, Brazzaville. Le bouton « Itinéraire » de la page ouvre le trajet dans votre application de cartes."}}]}</script>
 </head>
 <body>
 
@@ -286,6 +299,11 @@ footer a{color:var(--gold);font-weight:700}
   </div>
 </section>
 
+<!-- APROPOS -->
+<section class="about" id="apropos">
+  <div class="wrap rv"><p class="eyebrow">Buffet à volonté & self-service</p><h2>Karibu Self, buffet à volonté à Brazzaville</h2><p class="t">Karibu Self est un restaurant buffet à volonté et self-service, ouvert 24h/24 au 92 avenue de l'Indépendance, à Brazzaville. Le buffet est à 10 000 FCFA, servi de 22h à 12h le lendemain, avec une carte de plats, pizzas, barbecue et boissons. Comedy club chaque vendredi.</p></div>
+</section>
+
 <!-- AMBIANCE -->
 <section class="amb" id="ambiance">
   <div class="wrap rv">
@@ -295,7 +313,7 @@ footer a{color:var(--gold);font-weight:700}
     <!-- BUFFET-INFO -->
     <div class="buffet"><small>Buffet à volonté</small><b>10 000 FCFA</b><span>Servi de 22h à 12h : toute la nuit et le matin.</span></div>
     <div class="mosaic">
-      <figure class="tile wide"><img src="cat-cocktails.webp" alt="Cocktail Karibu" loading="lazy"><span>Cocktails</span></figure>
+      <figure class="tile wide"><img src="cat-cocktails.webp" alt="Cocktail au restaurant Karibu Self, Brazzaville" loading="lazy"><span>Cocktails</span></figure>
       <figure class="tile"><img src="cat-bieres.webp" alt="Bière pression" loading="lazy"><span>Bières bien fraîches</span></figure>
       <figure class="tile"><img src="cat-spiritueux.webp" alt="Whisky et spiritueux" loading="lazy"><span>Whisky &amp; spiritueux</span></figure>
     </div>
@@ -320,7 +338,7 @@ footer a{color:var(--gold);font-weight:700}
         </div>
       </div>
       <div class="frame">
-        <div class="ph"><img src="poulet-mayo.webp" alt="Poulet mayo, le plat signature de Karibu" loading="lazy" width="600" height="750"></div>
+        <div class="ph"><img src="poulet-mayo.webp" alt="Poulet mayo, le plat signature de Karibu Self à Brazzaville" loading="lazy" width="600" height="750"></div>
         <div class="sticker"><b>7 500</b><small>FC</small></div>
       </div>
     </div>
@@ -422,6 +440,16 @@ footer a{color:var(--gold);font-weight:700}
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap rv"><p class="eyebrow">Infos pratiques</p><h2>Questions fréquentes</h2>
+    <details><summary>Karibu Self est-il ouvert 24h/24 ?</summary><p>Oui, Karibu Self est ouvert 24h/24.</p></details>
+    <details><summary>Quel est le prix du buffet à volonté ?</summary><p>Le buffet est à 10 000 FCFA. Il est servi de 22h le soir jusqu'à 12h le lendemain, toute la nuit et le matin.</p></details>
+    <details><summary>Quand a lieu le comedy club ?</summary><p>Chaque vendredi, de 18h à 19h30.</p></details>
+    <details><summary>Où se trouve Karibu Self à Brazzaville ?</summary><p>Au 92 avenue de l'Indépendance, Brazzaville. Le bouton « Itinéraire » de la page ouvre le trajet dans votre application de cartes.</p></details>
+  </div>
+</section>
+
 <!-- INFOS -->
 <section class="info" id="infos">
   <div class="wrap rv">
@@ -434,14 +462,14 @@ footer a{color:var(--gold);font-weight:700}
         <div class="icard"><svg viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 7c0-1.5 1-1.5 1-3M14 7c0-1.5 1-1.5 1-3"/></svg><div><small>Buffet à volonté</small><b>10 000 FCFA · de 22h à 12h</b></div></div>
         <div class="icard"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div><small>Téléphone</small><b>06 820 1220</b></div></div>
         <div class="btnrow">
-          <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Karibu+Self+92+Avenue+de+l%27Ind%C3%A9pendance+Brazzaville" target="_blank" rel="noopener">Itinéraire</a>
+          <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=-4.2716182%2C15.2835904&query_place_id=ChIJHboDjn4zahoR8YmHmmFkgmI" target="_blank" rel="noopener">Itinéraire</a>
           <a class="btn line" href="tel:+242068201220">Appeler</a>
           <a class="btn wa" href="https://wa.me/242068201220?text=Bonjour%20Karibu%2C%20j%27ai%20une%20question." target="_blank" rel="noopener">WhatsApp</a>
         </div>
       </div>
       <div class="map">
         <iframe title="Karibu sur la carte" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=Karibu+Self+92+Avenue+de+l%27Ind%C3%A9pendance+Brazzaville&output=embed"></iframe>
+          src="https://www.google.com/maps?q=-4.2716182,15.2835904&output=embed"></iframe>
       </div>
     </div>
   </div>
