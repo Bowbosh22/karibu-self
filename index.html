@@ -250,6 +250,10 @@ footer a{color:var(--gold);font-weight:700}
 .adr .act{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:10px}.adr .act .note{font-size:.8rem;color:var(--mute);padding:12px 0}
 @media(min-width:820px){.adr .cards{grid-template-columns:1fr 1fr;gap:28px}}
 .buffet{margin-top:26px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding:18px 22px;border-radius:var(--r);border:1px solid rgba(224,171,74,.5);background:rgba(224,171,74,.08);max-width:640px}.buffet small{font-size:.66rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);flex-basis:100%}.buffet b{font-family:"Passion One",sans-serif;font-weight:400;font-size:2.2rem;line-height:1;color:var(--cream)}.buffet span{color:var(--mute);font-size:.95rem}
+/*QRB*/.qrb{background:var(--ink)}.qrb .qbox{display:grid;gap:26px;align-items:center;margin-top:0;padding:26px 22px;border-radius:var(--r);border:1px solid rgba(224,171,74,.4);background:rgba(224,171,74,.06)}
+.qrb img{width:190px;height:190px;border-radius:14px;background:#fff;padding:8px;justify-self:center;display:block}
+.qrb h2{font-size:clamp(1.9rem,6vw,2.7rem)}.qrb p.t{color:var(--mute);margin-top:10px;max-width:460px}.qrb .btn{margin-top:16px}
+@media(min-width:760px){.qrb .qbox{grid-template-columns:auto 1fr;gap:40px;padding:30px 40px}.qrb img{width:210px;height:210px}}
 </style>
 </head>
 <body>
@@ -350,6 +354,16 @@ footer a{color:var(--gold);font-weight:700}
     </div>
     <div class="center"><a class="btn main" href="menu.html">Ouvrir le menu complet</a></div>
   </div>
+</section>
+
+<!-- QRMENU -->
+<section class="qrb" id="qr-menu" style="padding:0 0 56px">
+  <div class="wrap rv"><div class="qbox">
+    <img src="qr-menu.png" width="210" height="210" alt="QR code du menu de Karibu Self" loading="lazy">
+    <div><p class="eyebrow">Sur votre téléphone</p><h2>Scannez, le menu s'ouvre</h2>
+    <p class="t">Pointez l'appareil photo de votre téléphone sur ce code pour ouvrir la carte de Karibu Self.</p>
+    <a class="btn line" href="menu.html">Ouvrir le menu</a></div>
+  </div></div>
 </section>
 
 <!-- RESERVER -->
